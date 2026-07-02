@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỷ niệm 30/4 - Ngày Giải phóng miền Nam</title>
+    <style>
+        /* Đặt lại các mặc định của trình duyệt */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Biến màu sắc chủ đạo */
+        :root {
+            --red-flag: #da251d;
+            --yellow-star: #ffff00;
+            --dark-red: #b31b16;
+            --text-color: #333;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Phần Header / Banner chính */
+        .hero {
+            background: linear-gradient(rgba(218, 37, 29, 0.8), rgba(179, 27, 22, 0.9)), 
+                        url('https://images.unsplash.com/photo-1596420556637-299f1165d5df?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .star {
+            color: var(--yellow-star);
+            font-size: 80px;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(255, 255, 0, 0.5);
+            animation: pulse 2s infinite;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            color: var(--yellow-star);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+            font-weight: 500;
+            margin-bottom: 30px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin-bottom: 40px;
+        }
+
+        /* Nút kêu gọi hành động */
+        .btn {
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--red-flag);
+            background-color: var(--yellow-star);
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            background-color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Phần Nội dung lịch sử */
+        .content-section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .content-section h2 {
+            font-size: 2.5rem;
+            color: var(--red-flag);
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .content-section p {
+            font-size: 1.1rem;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-red);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Hiệu ứng nhấp nháy cho ngôi sao */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Reponsive cho điện thoại */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero h2 { font-size: 1.5rem; }
+            .star { font-size: 60px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Khung hiển thị chính -->
+    <header class="hero">
+        <div class="star">★</div>
+        <h1>Đại thắng mùa xuân</h1>
+        <h2>Kỷ niệm 51 năm Ngày Giải phóng miền Nam, thống nhất đất nước<br>(30/04/1975 - 30/04/2026)</h2>
+        <p>Tháng Tư lịch sử, cả nước lại cùng nhau ôn lại trang sử hào hùng của dân tộc. Tự hào truyền thống vẻ vang, hướng tới tương lai rạng ngời của đất nước Việt Nam.</p>
+        <a href="#y-nghia" class="btn">Tìm hiểu thêm</a>
+    </header>
+
+    <!-- Phần nội dung -->
+    <main>
+        <section id="y-nghia" class="content-section">
+            <h2>Ý nghĩa lịch sử ngày 30/4</h2>
+            <p>
+                Ngày 30/4/1975 là một mốc son chói lọi trong lịch sử dựng nước và giữ nước của dân tộc Việt Nam. 
+                Chiến thắng vĩ đại này đã kết thúc vẻ vang chặng đường 21 năm kháng chiến chống Mỹ cứu nước, hoàn thành 
+                cách mạng dân tộc dân chủ nhân dân trên cả nước, thống nhất non sông về một mối.
+            </p>
+            <p>
+                Đại thắng mùa xuân năm 1975 không chỉ là niềm tự hào của muôn triệu người con đất Việt mà còn 
+                mang tầm vóc quốc tế to lớn, cổ vũ mạnh mẽ phong trào đấu tranh giải phóng dân tộc của các nước 
+                bị áp bức trên toàn thế giới.
+            </p>
+            <p>
+                Hôm nay, kỷ niệm 51 năm ngày đất nước trọn niềm vui (1975 - 2026), thế hệ trẻ Việt Nam không ngừng 
+                biết ơn sự hy sinh to lớn của các thế hệ cha anh, từ đó nguyện ra sức học tập, cống hiến và xây dựng 
+                đất nước Việt Nam ngày càng phồn vinh, hạnh phúc.
+            </p>
+        </section>
+    </main>
+
+    <!-- Chân trang -->
+    <footer>
+        <p>&copy; 2026 - Tự hào Việt Nam. Thiết kế nhân dịp kỷ niệm 30/4.</p>
+    </footer>
+
+    <!-- JavaScript thêm hiệu ứng cuộn mượt (Smooth Scroll) -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
